@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **UPF / 08** &nbsp; / &nbsp; Inventory strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A05** &nbsp; / &nbsp; Inventory strategy
 
 # Size Assortment & Inventory Planning
 
