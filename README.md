@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A05** &nbsp; / &nbsp; Inventory strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **A05** &nbsp; / &nbsp; Inventory strategy &nbsp; / &nbsp; [Case study](https://sebguo.github.io/cases/a05/) · [Portfolio](https://sebguo.github.io/)
 
 # Size Assortment & Inventory Planning
 
