@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.DS_Store
+private/
+*.ipynb
+**/train.csv
+**/test_features.csv
+**/submission.csv
+**/exceptions.csv
+
+ANSUR_II_MALE_Public.csv
+Telco-Customer-Churn.csv

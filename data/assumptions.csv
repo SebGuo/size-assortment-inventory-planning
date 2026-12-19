@@ -1,0 +1,5 @@
+scenario,setup_eur,review_eur,miss_eur,left_eur
+Base,600,10,18,4
+Low setup cost,200,10,18,4
+Costly reviews,600,20,18,4
+High setup cost,1500,10,18,4
